@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Semantic Layout</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #f0f4f8;
+      --surface: #e3eaf2;
+      --border: #c8d6e5;
+      --text: #1a202c;
+      --gap: 10px;
+      --radius: 6px;
+    }
+
+    body {
+      font-family: 'Georgia', serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: grid;
+      grid-template-rows: auto auto 1fr auto;
+      gap: var(--gap);
+      padding: var(--gap);
+    }
+
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 40px;
+      text-align: center;
+    }
+
+    nav {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 40px;
+      text-align: center;
+    }
+
+    section {
+      display: grid;
+      grid-template-columns: 220px 1fr 220px;
+      gap: var(--gap);
+      min-height: 420px;
+    }
+
+    aside:first-of-type,
+    aside:last-of-type {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    main {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    footer {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 40px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <header>Header</header>
+
+  <nav>Navigation Menu</nav>
+
+  <section>
+    <aside>Content</aside>
+    <main>Main Content</main>
+    <aside>Content</aside>
+  </section>
+
+  <footer>Footer</footer>
+
+</body>
+</html>
